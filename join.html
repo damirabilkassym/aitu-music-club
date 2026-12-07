@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apply to join AITU Music Club or get in touch with the team."><title>Join & contact — AITU Music Club </title>
+    <link rel="stylesheet" href="css/styles.css"><script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header"><a class="brand" href="index.html"><img src="assets/aitu-music-club-logo.png" alt="AITU Music Club logo"><span>AITU<br>Music Club</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="events.html">Events</a><a href="members.html">Club life</a><a href="gallery.html">Gallery</a><a class="nav-cta active" href="join.html">Join the club ↗</a>
+      </nav>
+    </header>
+    <main class="page-main">
+      <div class="page-title compact-title">
+        <p class="eyebrow">YOUR NEXT VERSE STARTS HERE
+        </p>
+        <h1>Come as<br><span>you are.</span>
+        </h1>
+        <p class="lede">Tell us a little about yourself and choose where you'd like to contribute. We'll be glad to meet you.
+        </p>
+      </div>
+      <div class="join-layout">
+        <form id="join-form" class="join-form" novalidate>
+          <div class="form-row">
+            <div class="form-field"><label for="full-name">Your name <span>*</span></label><input id="full-name" name="name" type="text" autocomplete="name" required><small class="field-error" id="name-error"></small>
+            </div>
+            <div class="form-field"><label for="telegram">Telegram username <span>*</span></label><input id="telegram" name="telegram" type="text" placeholder="@yourname" required><small class="field-error" id="telegram-error"></small>
+            </div>
+          </div>
+          <div class="form-field"><label for="study-group">Study group <span>*</span></label><input id="study-group" name="group" type="text" placeholder="e.g. SE-2301" required><small class="field-error" id="group-error"></small>
+          </div>
+          <div class="form-field"><label for="department">Where would you like to join? <span>*</span></label><select id="department" name="department" required><option value="">Choose a team</option><option value="instrumentalist">Performing / instrumentalists</option><option value="technical">Technical team</option><option value="marketing">Marketing team</option></select><small class="field-error" id="department-error"></small>
+          </div>
+          <div class="form-field instrument-field" id="instrument-field" hidden><label for="instrument">Instrument or vocals <span>*</span></label><input id="instrument" name="instrument" type="text" placeholder="e.g. vocals, bass guitar"><small class="field-error" id="instrument-error"></small>
+          </div><label class="consent-check"><input id="consent" type="checkbox" required><span>I'm happy for the club to use these details to contact me about my application. <b>*</b></span></label><small class="field-error" id="consent-error"></small><button class="button form-submit" type="submit">Send application <span>↗</span></button>
+          <p class="form-message" id="form-message" aria-live="polite">This is a class demo. Your application won't be sent or stored.
+          </p>
+          <p class="form-footnote">* Required fields. This demonstration form does not send or save your information.
+          </p>
+        </form>
+        <aside class="contact-aside">
+          <p class="eyebrow">SAY HELLO
+          </p>
+          <h2>Let's make<br>something loud.
+          </h2>
+          <p>For event announcements and club news, follow the AITU Music Club on Instagram. For university information, see the AITU website.
+          </p><a class="contact-link" href="https://www.instagram.com/aitu_music/" target="_blank" rel="noopener noreferrer">Instagram <span>↗</span></a><a class="contact-link" href="https://t.me/aitumusicclub" target="_blank" rel="noopener noreferrer">Telegram <span>↗</span></a><a class="contact-link" href="https://www.youtube.com/@AITUMusicClub" target="_blank" rel="noopener noreferrer">YouTube <span>↗</span></a><a class="contact-link" href="https://astanait.edu.kz/" target="_blank" rel="noopener noreferrer">Astana IT University <span>↗</span></a>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer"><a class="footer-brand" href="index.html">AITU MUSIC CLUB <span>♪</span></a>
+      <p>The show must go on.
+      </p>
+      <div class="footer-links"><a href="https://astanait.edu.kz/" target="_blank" rel="noopener noreferrer">Astana IT University ↗</a><a href="https://www.instagram.com/aitu_music/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://t.me/aitumusicclub" target="_blank" rel="noopener noreferrer">Telegram <span>↗</span></a><a href="https://www.youtube.com/@AITUMusicClub" target="_blank" rel="noopener noreferrer">YouTube <span>↗</span></a><a href="join.html">Contact & join ↗</a>
+      </div><small>© AITU Music Club · Student project</small>
+    </footer>
+  </body>
+</html>
